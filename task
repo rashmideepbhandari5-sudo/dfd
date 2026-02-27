@@ -1,0 +1,8 @@
+# login
+  - user enter email and password
+  -  check if this email exsts before or not 
+  - if not 
+     - display the error message as like in the register page
+  - if yes
+     - tyo email vako user ko password ra hamle pathako password check garnayo paryo
+     if match then display user login and redirect to home page.
